@@ -1,8 +1,8 @@
 # tono3679-creator.github.io
 
-ポートフォリオサイト（YU Portfolio）です。GitHub Pages で公開しています。
+ポートフォリオサイト（YU Portfolio）です。Vercel（プロジェクト portfolio）で公開しています。
 
-公開URL: https://tono3679-creator.github.io/
+公開URL: https://dxwork.vercel.app/
 
 ビルド不要の静的サイトです。ファイルを編集して `main` に push すると反映されます。
 
@@ -15,3 +15,5 @@
 | `404.html` / `sitemap.xml` / `robots.txt` / `favicon.svg` | その他 |
 
 作品を追加するときは、`works/` に詳細ページを1つ作り、トップページの「制作実績」と `sitemap.xml` に追記してください。
+
+旧 URL（GitHub Pages: tono3679-creator.github.io）は各ページ先頭の小さなスクリプトで dxwork.vercel.app の同じページへ転送しています（GitHub Pages 側で開いたときだけ動きます）。

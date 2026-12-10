@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tono3679-creator.github.io/</loc></url>
-  <url><loc>https://tono3679-creator.github.io/works/delivery-manager/</loc></url>
-  <url><loc>https://tono3679-creator.github.io/works/reserveflow/</loc></url>
-  <url><loc>https://tono3679-creator.github.io/works/kensetsu-dx-manager/</loc></url>
-  <url><loc>https://tono3679-creator.github.io/works/flowdesk/</loc></url>
-  <url><loc>https://tono3679-creator.github.io/works/invoice-manager/</loc></url>
-  <url><loc>https://tono3679-creator.github.io/works/gas-billing-system/</loc></url>
-  <url><loc>https://tono3679-creator.github.io/works/stockflow/</loc></url>
-  <url><loc>https://tono3679-creator.github.io/works/docflow/</loc></url>
+  <url><loc>https://dxwork.vercel.app/</loc></url>
+  <url><loc>https://dxwork.vercel.app/works/delivery-manager/</loc></url>
+  <url><loc>https://dxwork.vercel.app/works/reserveflow/</loc></url>
+  <url><loc>https://dxwork.vercel.app/works/kensetsu-dx-manager/</loc></url>
+  <url><loc>https://dxwork.vercel.app/works/flowdesk/</loc></url>
+  <url><loc>https://dxwork.vercel.app/works/invoice-manager/</loc></url>
+  <url><loc>https://dxwork.vercel.app/works/gas-billing-system/</loc></url>
+  <url><loc>https://dxwork.vercel.app/works/stockflow/</loc></url>
+  <url><loc>https://dxwork.vercel.app/works/docflow/</loc></url>
 </urlset>
